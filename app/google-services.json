@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "271998658800",
+    "project_id": "qr-scanner-fa4da",
+    "storage_bucket": "qr-scanner-fa4da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:271998658800:android:bdd622c68878a7e9f23a35",
+        "android_client_info": {
+          "package_name": "com.osman.scanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADlvn6ec1rYR73IO4Ml6PbNzTL7-5T2HI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
